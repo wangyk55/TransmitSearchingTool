@@ -1,5 +1,7 @@
 # TransmitSearchingTool
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 通过`selenuium`来对12306网页进行模拟访问，查询车次余票情况。
 
 **特点：**
